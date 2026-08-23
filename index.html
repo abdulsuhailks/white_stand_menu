@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WhiteStand Restaurant</title>
+    <meta
+      name="description"
+      content="WhiteStand Restaurant offers bold coastal flavors, premium grilled dishes, and a modern dining experience."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700;800&family=Material+Symbols+Outlined:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand" aria-label="WhiteStand logo">
+          <div class="brand-mark">W</div>
+          <div class="brand-text">
+            <span class="brand-name">WhiteStand</span>
+            <span class="brand-tag">Restaurant</span>
+          </div>
+        </div>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#specials">Today's Specials</a>
+          <a href="#menu">Menu</a>
+          <a href="#about">Story</a>
+        </nav>
+
+        <button class="reservation-button">Book a table</button>
+      </header>
+
+      <main>
+        <section class="hero" id="home">
+          <div class="hero-copy">
+            <p class="eyebrow">Fresh • Fire • Flavor</p>
+            <h1>Where every plate feels like a celebration.</h1>
+            <p class="lead">
+              WhiteStand blends modern kitchen craft with timeless comfort — serving slow-cooked classics,
+              coastal favorites, and handcrafted desserts in a warm, elevated space.
+            </p>
+
+            <div class="cta-row">
+              <a class="primary-button" href="#menu">View menu</a>
+              <a class="secondary-button" href="#about">Our story</a>
+            </div>
+
+            <div class="hero-stats" aria-label="Restaurant statistics">
+              <div>
+                <strong>12+</strong>
+                <span>Years of flavor</span>
+              </div>
+              <div>
+                <strong>4.9/5</strong>
+                <span>Guest rating</span>
+              </div>
+              <div>
+                <strong>180+</strong>
+                <span>Signature plates</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Dish showcase">
+            <div class="image-stack">
+              <img
+                class="hero-image large"
+                src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80"
+                alt="Chef plating a gourmet meal"
+              />
+              <div class="floating-badge">
+                <span class="badge-kicker">Chef's Pick</span>
+                <strong>Smoked Saffron Grill</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- <section class="features" aria-label="Key features">
+          <article>
+            <span class="material-symbols">restaurant</span>
+            <div>
+              <h3>Chef-led cuisine</h3>
+              <p>Curated plates inspired by coastal textures, warm spices, and seasonal ingredients.</p>
+            </div>
+          </article>
+
+          <article>
+            <span class="material-symbols">local_florist</span>
+            <div>
+              <h3>Fresh ingredients</h3>
+              <p>Our kitchen starts with market-fresh produce, responsibly sourced meats, and seafood.</p>
+            </div>
+          </article>
+
+          <article>
+            <span class="material-symbols">wine_bar</span>
+            <br>
+            <div>
+              <h3>Crafted pairings</h3>
+              <p>Handpicked drinks and signature pours designed to elevate every bite and conversation.</p>
+            </div>
+          </article>
+        </section> -->
+
+        <section class="specials" id="specials">
+          <div class="section-heading">
+            <p class="eyebrow">House favorites</p>
+            <h2>Today's Specials</h2>
+          </div>
+
+          <div class="special-carousel-shell">
+            <button class="special-nav prev" type="button" aria-label="Previous specials">‹</button>
+            <div class="special-carousel" aria-label="Today specials carousel">
+              <div class="special-track">
+                <article class="special-card">
+                  <div class="image-wrap">
+                    <img
+                      src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80"
+                      alt="Volcanic Fish Curry"
+                    />
+                    <span class="tag tag-hot">20% OFF</span>
+                  </div>
+                  <div class="card-body">
+                    <h3>Volcanic Fish Curry</h3>
+                    <p>Extra spicy catch of the day, slow-cooked in earthy coconut and bright citrus notes.</p>
+                    <div class="card-meta">
+                      <strong>₹220</strong>
+                      <button type="button">Order</button>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="special-card">
+                  <div class="image-wrap">
+                    <img
+                      src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80"
+                      alt="Obsidian Beef Roast"
+                    />
+                    <span class="tag tag-gold">Chef's Pick</span>
+                  </div>
+                  <div class="card-body">
+                    <h3>Obsidian Beef Roast</h3>
+                    <p>Slow-roasted cubes of beef with dark spice rub, shallot glaze, and charred herbs.</p>
+                    <div class="card-meta">
+                      <strong>₹350</strong>
+                      <button type="button">Order</button>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="special-card">
+                  <div class="image-wrap">
+                    <img
+                      src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80"
+                      alt="Grand Sadya"
+                    />
+                    <span class="tag tag-new">New</span>
+                  </div>
+                  <div class="card-body">
+                    <h3>Grand Sadya</h3>
+                    <p>A complete symphony of vegetarian curries, rice, pickles, and house-made accompaniments.</p>
+                    <div class="card-meta">
+                      <strong>₹190</strong>
+                      <button type="button">Order</button>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="special-card">
+                  <div class="image-wrap">
+                    <img
+                      src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80"
+                      alt="Grand Sadya"
+                    />
+                    <span class="tag tag-new">New</span>
+                  </div>
+                  <div class="card-body">
+                    <h3>Grand Sadya</h3>
+                    <p>A complete symphony of vegetarian curries, rice, pickles, and house-made accompaniments.</p>
+                    <div class="card-meta">
+                      <strong>₹190</strong>
+                      <button type="button">Order</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <button class="special-nav next" type="button" aria-label="Next specials">›</button>
+          </div>
+        </section>
+
+        <section class="menu" id="menu">
+          <div class="menu-header">
+            <div class="section-heading align-left">
+              <p class="eyebrow">Curated selection</p>
+              <h2>Full Menu</h2>
+            </div>
+
+            <div class="filter-area">
+              <div class="tabs" role="tablist" aria-label="Menu categories">
+                <button class="tab active" type="button" data-filter="all">All</button>
+                <button class="tab" type="button" data-filter="seafood">Seafood</button>
+                <button class="tab" type="button" data-filter="meat">Meat</button>
+                <button class="tab" type="button" data-filter="chicken">Chicken</button>
+                <button class="tab" type="button" data-filter="vegetarian">Vegetarian</button>
+                <button class="tab" type="button" data-filter="drinks">Drinks</button>
+              </div>
+
+              <label class="search-box" aria-label="Search the menu">
+                <span class="material-symbols">search</span>
+                <input id="menu-search" type="search" placeholder="Search the menu..." />
+              </label>
+            </div>
+          </div>
+
+          <div class="menu-groups">
+            <div class="menu-category" data-category="seafood">
+              <h3>Seafood</h3>
+              <div class="dish-list">
+                <article class="dish" data-name="meen curry" data-category="seafood">
+                  <img src="https://images.unsplash.com/photo-1617093727343-374698b1b08d?auto=format&fit=crop&w=600&q=80" alt="Meen Curry" />
+                  <div class="dish-content">
+                    <div class="dish-topline">
+                      <h4>Meen Curry</h4>
+                      <span>₹280</span>
+                    </div>
+                    <p>Traditional spicy fish curry, slow-cooked in earthen pots with fiery red chilies and fresh coconut.</p>
+                    <div class="portion-row">
+                      <span>Portion</span>
+                      <div class="portion-pills" aria-label="portion options">
+                        <button type="button">Q</button>
+                        <button type="button">H</button>
+                        <button type="button" class="selected">F</button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="dish" data-name="prawn roast" data-category="seafood">
+                  <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=600&q=80" alt="Prawn Roast" />
+                  <div class="dish-content">
+                    <div class="dish-topline">
+                      <h4>Prawn Roast</h4>
+                      <span>₹340</span>
+                    </div>
+                    <p>Juicy tiger prawns roasted with crushed pepper, shallots, and fragrant curry leaves.</p>
+                    <div class="portion-row">
+                      <span>Portion</span>
+                      <div class="portion-pills" aria-label="portion options">
+                        <button type="button">Q</button>
+                        <button type="button">H</button>
+                        <button type="button" class="selected">F</button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="menu-category" data-category="meat">
+              <h3>Meat</h3>
+              <div class="dish-list">
+                <article class="dish" data-name="beef fry" data-category="meat">
+                  <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=600&q=80" alt="Beef Fry" />
+                  <div class="dish-content">
+                    <div class="dish-topline">
+                      <h4>Beef Fry</h4>
+                      <span>₹320</span>
+                    </div>
+                    <p>Slow-roasted cubes of beef with aromatic spices, caramelized onions, and toasted coconut slivers.</p>
+                    <div class="portion-row">
+                      <span>Portion</span>
+                      <div class="portion-pills" aria-label="portion options">
+                        <button type="button">Q</button>
+                        <button type="button">H</button>
+                        <button type="button" class="selected">F</button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="dish" data-name="mutton stew" data-category="meat">
+                  <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="Mutton Stew" />
+                  <div class="dish-content">
+                    <div class="dish-topline">
+                      <h4>Mutton Stew</h4>
+                      <span>₹360</span>
+                    </div>
+                    <p>Tender mutton chunks simmered in a mild, fragrant coconut milk broth with fresh vegetables.</p>
+                    <div class="portion-row">
+                      <span>Portion</span>
+                      <div class="portion-pills" aria-label="portion options">
+                        <button type="button">Q</button>
+                        <button type="button">H</button>
+                        <button type="button" class="selected">F</button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="menu-category" data-category="vegetarian">
+              <h3>Vegetarian</h3>
+              <div class="dish-list">
+                <article class="dish" data-name="veg meals" data-category="vegetarian">
+                  <img src="https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=600&q=80" alt="Veg Meals" />
+                  <div class="dish-content">
+                    <div class="dish-topline">
+                      <h4>Veg Meals</h4>
+                      <span>₹180</span>
+                    </div>
+                    <p>A complete symphony of traditional vegetarian curries, rice, and accompaniments served in perfect balance.</p>
+                    <div class="portion-row">
+                      <span>Portion</span>
+                      <div class="portion-pills" aria-label="portion options">
+                        <button type="button">Q</button>
+                        <button type="button">H</button>
+                        <button type="button" class="selected">F</button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="dish" data-name="paneer butter masala" data-category="vegetarian">
+                  <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80" alt="Paneer Butter Masala" />
+                  <div class="dish-content">
+                    <div class="dish-topline">
+                      <h4>Paneer Butter Masala</h4>
+                      <span>₹240</span>
+                    </div>
+                    <p>Rich and creamy cottage cheese curry with a perfectly spiced tomato-butter gravy.</p>
+                    <div class="portion-row">
+                      <span>Portion</span>
+                      <div class="portion-pills" aria-label="portion options">
+                        <button type="button">Q</button>
+                        <button type="button">H</button>
+                        <button type="button" class="selected">F</button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="menu-category" data-category="chicken">
+              <h3>Chicken</h3>
+              <div class="dish-list">
+                <article class="dish" data-name="coconut chicken roast" data-category="chicken">
+                  <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80" alt="Coconut Chicken Roast" />
+                  <div class="dish-content">
+                    <div class="dish-topline">
+                      <h4>Coconut Chicken Roast</h4>
+                      <span>₹300</span>
+                    </div>
+                    <p>Golden-fried chicken tossed with fresh coconut, curry leaves, and a whisper of black pepper.</p>
+                    <div class="portion-row">
+                      <span>Portion</span>
+                      <div class="portion-pills" aria-label="portion options">
+                        <button type="button">Q</button>
+                        <button type="button">H</button>
+                        <button type="button" class="selected">F</button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="menu-category" data-category="drinks">
+              <h3>Drinks</h3>
+              <div class="dish-list">
+                <article class="dish" data-name="mango cooler" data-category="drinks">
+                  <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=600&q=80" alt="Mango Cooler" />
+                  <div class="dish-content">
+                    <div class="dish-topline">
+                      <h4>Mango Cooler</h4>
+                      <span>₹150</span>
+                    </div>
+                    <p>Fresh mango, lime, mint, and sparkling soda with a bright tropical finish.</p>
+                    <div class="portion-row">
+                      <span>Portion</span>
+                      <div class="portion-pills" aria-label="portion options">
+                        <button type="button">S</button>
+                        <button type="button" class="selected">M</button>
+                        <button type="button">L</button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="story" id="about">
+          <div class="story-image">
+            <img
+              src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80"
+              alt="WhiteStand restaurant dining room"
+            />
+          </div>
+
+          <div class="story-copy">
+            <p class="eyebrow">A warm welcome</p>
+            <h2>Crafted for slow evenings and lively gatherings.</h2>
+            <p>
+              At WhiteStand, we believe the best dining moments happen when great food meets thoughtful service.
+              Our menu celebrates bold local ingredients, slow-cooked comfort, and a contemporary taste for modern dining.
+            </p>
+
+            <ul class="story-points">
+              <li>Private dining and intimate events</li>
+              <li>Signature tasting experiences</li>
+              <li>Seasonal specials from our chef's table</li>
+            </ul>
+
+            <a class="primary-button" href="#specials">Reserve tonight</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-brand">
+          <div class="brand" aria-label="WhiteStand logo">
+            <div class="brand-mark">W</div>
+            <div class="brand-text">
+              <span class="brand-name">WhiteStand</span>
+              <span class="brand-tag">Restaurant</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="#">Location</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+
+        <p>© <span id="year"></span> WhiteStand Restaurant. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script src="script.js?v=2"></script>
+  </body>
+</html>
